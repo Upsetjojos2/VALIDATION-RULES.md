@@ -17,5 +17,5 @@
 Garante integridade dos dados — zero lead perdido por falta de contato.
 
 ## Screenshots
-![Regras de Validação](images/validation-rules.png)
+![Regras de Validação](Captura de tela 2026-04-30 204904.png)
 ![Erro em ação](images/validation-error.png)
