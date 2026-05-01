@@ -18,4 +18,4 @@ Garante integridade dos dados — zero lead perdido por falta de contato.
 
 ## Screenshots
 ![Regras de Validação](images/validation-rules.png)
-![Erro em ação]https://github.com/Upsetjojos2/VALIDATION-RULES.md/blob/main/Captura%20de%20tela%202026-04-30%20205156.png)
+![Erro em ação](images/validation-error.png)
